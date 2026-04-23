@@ -1,3 +1,1 @@
-line 1
-line 2 modified
-line 3
+content from feature branch
